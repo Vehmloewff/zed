@@ -1,5 +1,7 @@
 pub mod anthropic;
 pub mod bedrock;
+pub mod chatgpt_plus_pro;
+
 pub mod cloud;
 pub mod copilot_chat;
 pub mod deepseek;

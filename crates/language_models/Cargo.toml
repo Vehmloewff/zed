@@ -25,6 +25,7 @@ cloud_api_client.workspace = true
 cloud_api_types.workspace = true
 collections.workspace = true
 component.workspace = true
+context_server.workspace = true
 convert_case.workspace = true
 copilot.workspace = true
 copilot_chat.workspace = true
@@ -37,6 +38,7 @@ fs.workspace = true
 futures.workspace = true
 google_ai = { workspace = true, features = ["schemars"] }
 gpui.workspace = true
+rand.workspace = true
 gpui_tokio.workspace = true
 http_client.workspace = true
 language.workspace = true
@@ -59,6 +61,7 @@ smol.workspace = true
 strum.workspace = true
 tokio = { workspace = true, features = ["rt", "rt-multi-thread"] }
 ui.workspace = true
+url.workspace = true
 ui_input.workspace = true
 util.workspace = true
 vercel = { workspace = true, features = ["schemars"] }

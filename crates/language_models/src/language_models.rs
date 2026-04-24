@@ -18,6 +18,7 @@ pub use crate::extension::init_proxy as init_extension_proxy;
 
 use crate::provider::anthropic::AnthropicLanguageModelProvider;
 use crate::provider::bedrock::BedrockLanguageModelProvider;
+use crate::provider::chatgpt_plus_pro::ChatGptPlusProLanguageModelProvider;
 use crate::provider::cloud::CloudLanguageModelProvider;
 use crate::provider::copilot_chat::CopilotChatLanguageModelProvider;
 use crate::provider::google::GoogleLanguageModelProvider;
@@ -332,6 +333,14 @@ fn register_language_model_providers(
     );
     registry.register_provider(
         Arc::new(OpenCodeLanguageModelProvider::new(
+            client.http_client(),
+            credentials_provider.clone(),
+            cx,
+        )),
+        cx,
+    );
+    registry.register_provider(
+        Arc::new(ChatGptPlusProLanguageModelProvider::new(
             client.http_client(),
             credentials_provider,
             cx,
